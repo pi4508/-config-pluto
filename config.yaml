@@ -1,3 +1,4 @@
 app_name: "my-service"
 environment: "production"
 # SETTINGS_BLOCK
+db_pool_size: '20'
